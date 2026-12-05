@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Starlink to Cell — Data Plans | Maxit Liberia</title>
+  <meta name="description" content="Fast, reliable satellite data paid via Orange Money." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <h1>Starlink to Cell<br />Data Plans</h1>
+      <p class="subtitle">Fast, reliable satellite data — paid via Orange Money</p>
+      <p class="powered">Powered by <strong>Max it LR</strong> · Maxit Liberia</p>
+    </header>
+
+    <section class="plans">
+      <h2>Choose your plan</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Basic</h3>
+          <div class="price">L$250</div>
+          <ul><li>5 GB data</li><li>Valid 7 days</li><li>Starlink backhaul</li></ul>
+          <button onclick="choosePlan('Basic', 250)">Select plan</button>
+        </div>
+        <div class="card">
+          <h3>Standard</h3>
+          <div class="price">L$500</div>
+          <ul><li>15 GB data</li><li>Valid 14 days</li><li>Starlink backhaul</li></ul>
+          <button onclick="choosePlan('Standard', 500)">Select plan</button>
+        </div>
+        <div class="card">
+          <h3>Premium</h3>
+          <div class="price">L$1200</div>
+          <ul><li>50 GB data</li><li>Valid 30 days</li><li>Starlink backhaul</li></ul>
+          <button onclick="choosePlan('Premium', 1200)">Select plan</button>
+        </div>
+      </div>
+      <p class="note">
+        Selecting a plan will redirect you to a secure Orange Money page.
+        Your Starlink to Cell plan will be activated shortly after payment.
+      </p>
+    </section>
+
+    <footer>© <span id="year"></span> Maxit Liberia</footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function choosePlan(name, price) {
+      // Replace with real Orange Money checkout link
+      alert('Selected: ' + name + ' — L$' + price);
+    }
+  </script>
+</body>
+</html>
